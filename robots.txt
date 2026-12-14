@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://snipe-for-animals.github.io/sitemap.xml
